@@ -6,7 +6,7 @@ Pedalling turns a DC motor that charges a 12 V battery. An Arduino Nano shows vo
 
 *Drawing of the mechanical layout and energy path.*
 
-**[Project page](https://a-khan2002.github.io/projects/bicycle-power-generator/)** · Part of the [embedded projects collection](../README.md)
+**[Project page](https://a-khan2002.github.io/bicycle-power-generator/)** · Part of the [embedded projects collection](https://github.com/A-khan2002/projects)
 
 > **Status:** The project notes report that the firmware compiles and its logic tests pass. It has **not yet been run on the finished hardware**, so check each output step by step.
 
